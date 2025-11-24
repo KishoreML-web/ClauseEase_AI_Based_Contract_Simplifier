@@ -330,9 +330,9 @@ This project is developed for **educational and research purposes**.
 
 ## 👨‍💻 Author
 
-**Sourab Singh**  
-🔗 GitHub: [@Sourabsb](https://github.com/Sourabsb)  
-📦 Repository: [Clause_Ease_AI_Based_Contract_Language_Simplifier](https://github.com/Sourabsb/Clause_Ease_AI_Based_Contract_Language_Simplifier)
+**Prabhu Kishore Kondepudi**  
+🔗 GitHub:KishoreML-web 
+📦 Repository: [Clause_Ease_AI_Based_Contract_Language_Simplifier](KishoreML-web/ClauseEase_AI_Based_Contract_Simplifier)
 
 ---
 
